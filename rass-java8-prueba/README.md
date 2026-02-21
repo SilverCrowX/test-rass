@@ -12,11 +12,6 @@ Requisitos implementados:
 
 El QR se guarda en: `output/qr.png`
 
-## Ejecutar en un IDE online (recomendado)
-- Replit: crea un Repl de Java, importa este proyecto como ZIP y ejecuta `mvn -q package` y luego el `java -jar ...`
-- Gitpod: abre un repo con este proyecto y ejecuta los mismos comandos.
-
-
 ## Entrada por args o por consola
 - Si ejecutas con 3 argumentos (Nombre Apellido Categoría), usa args.
 - Si no pasas argumentos, el programa pide los datos por consola.
